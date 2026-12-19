@@ -17,7 +17,7 @@
 <body>
 
 <div class="okuma-cubugu" aria-hidden="true"></div>
-<a class="duyuru" href="https://www.instagram.com/sbtu_roket/p/DgAAOXLM1ge/" target="_blank" rel="noopener" data-en="<strong>Applications open:</strong> join the Lagari Rocket Team for TEKNOFEST Medium Altitude →"><strong>Başvurular açık:</strong> Lagari Roket Takımı ile TEKNOFEST Orta İrtifa sahnesine çıkıyoruz, sen de katıl →</a>
+<a class="duyuru" href="roket-aviyonik-egitimi.html" data-en="<strong>New:</strong> read about our Rocketry &amp; Avionics Training →"><strong>Yeni:</strong> Roket &amp; Aviyonik Eğitimi yazımız yayında, oku →</a>
 
 <header class="ust">
 <div class="kap">
@@ -29,7 +29,7 @@
 <a href="#misyon" data-en="Mission">Misyonumuz</a>
 <a href="#projeler" data-en="Projects">Projeler</a>
 <a href="#ekipler" data-en="Teams">Ekipler</a>
-<a href="#etkinlikler" data-en="Events">Etkinlikler</a>
+
 <a href="#donem" data-en="This term">Bu dönem</a>
 <a href="#kaynaklar" data-en="Resources">Kaynaklar</a>
 <a href="#blog" data-en="Blog">Blog</a>
@@ -68,11 +68,23 @@
 <line x1="1100" y1="610" x2="1220" y2="610" stroke-width="10"/><path id="kuleKollari" d="M1180 300 L1062 300 M1180 420 L1062 420" stroke-width="4"/></g>
 <path d="M950 610 L1240 610 L1250 640 L940 640 Z" fill="#141B2E"/><rect x="1000" y="596" width="80" height="16" fill="#1E2740"/>
 <g id="roket" transform="translate(1040 284)">
-<g id="alev" opacity="0"><path class="alev-dis" d="M-14 312 C-12 352,0 412,0 452 C0 412,12 352,14 312 Z" fill="#FFB347"/><path d="M-8 312 C-6 342,0 382,0 402 C0 382,6 342,8 312 Z" fill="#FFF3D6"/></g>
-<path d="M0 0 C18 30, 22 70, 20 300 L-20 300 C-22 70, -18 30, 0 0 Z" fill="#EEF1F6"/>
-<rect x="-20" y="140" width="40" height="14" fill="#FF7A2F"/>
-<path d="M-20 260 L-44 312 L-20 300 Z M20 260 L44 312 L20 300 Z" fill="#2A3553"/>
-<rect x="-12" y="300" width="24" height="12" fill="#3E4B6B"/>
+<defs>
+<linearGradient id="rgGovde" x1="0" x2="1"><stop offset="0" stop-color="#8E97AB"/><stop offset=".38" stop-color="#F7F8FB"/><stop offset=".62" stop-color="#E4E8EF"/><stop offset="1" stop-color="#7D869B"/></linearGradient>
+<linearGradient id="rgBurun" x1="0" x2="1"><stop offset="0" stop-color="#B8481A"/><stop offset=".4" stop-color="#FF8A45"/><stop offset="1" stop-color="#A63E14"/></linearGradient>
+<linearGradient id="rgKanat" x1="0" x2="1"><stop offset="0" stop-color="#1B2338"/><stop offset="1" stop-color="#36415F"/></linearGradient>
+<linearGradient id="rgLule" x1="0" x2="1"><stop offset="0" stop-color="#2A3147"/><stop offset=".5" stop-color="#5C6680"/><stop offset="1" stop-color="#232A3D"/></linearGradient>
+</defs>
+<g id="alev" opacity="0"><path class="alev-dis" d="M-13 318 C-11 360,0 420,0 460 C0 420,11 360,13 318 Z" fill="#FFB347"/><path d="M-7 318 C-5 350,0 388,0 408 C0 388,5 350,7 318 Z" fill="#FFF3D6"/></g>
+<path d="M-15 300 L-12 318 L12 318 L15 300 Z" fill="url(#rgLule)"/>
+<path d="M-18 238 L-46 296 L-46 308 L-18 302 Z" fill="url(#rgKanat)"/>
+<path d="M18 238 L46 296 L46 308 L18 302 Z" fill="url(#rgKanat)"/>
+<rect x="-18" y="96" width="36" height="206" rx="2" fill="url(#rgGovde)"/>
+<path d="M0 0 C11 22,18 56,18 96 L-18 96 C-18 56,-11 22,0 0 Z" fill="url(#rgBurun)"/>
+<rect x="-18" y="96" width="36" height="3" fill="#2A3553" opacity=".55"/>
+<rect x="-18" y="168" width="36" height="9" fill="#FF7A2F"/>
+<rect x="-18" y="226" width="36" height="2.5" fill="#2A3553" opacity=".45"/>
+<text x="0" y="0" transform="translate(4 206) rotate(-90)" font-family="Space Grotesk,Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#2A3553" text-anchor="middle">SBTÜ</text>
+<path d="M-2.5 244 L2.5 244 L2.5 306 L-2.5 306 Z" fill="#1B2338"/>
 </g>
 </svg>
 <img class="hero-foto foto" src="hero.jpg" alt="" onerror="this.setAttribute('data-yok','')">
@@ -120,15 +132,40 @@
 
 <div class="gosterim" data-otomatik="7000">
 <div class="sekme-liste" role="tablist" aria-label="Neler yapıyoruz">
-<button role="tab" aria-selected="true" aria-controls="pnl-1" id="tab-1"><span class="no">01</span><span><b data-en="Design">Tasarım</b><small data-en="From nose cone to fins in SolidWorks">SolidWorks'te burun konisinden kanatçığa</small></span><i class="ilerleme"></i></button>
+<button role="tab" aria-selected="true" aria-controls="pnl-1" id="tab-1"><span class="no">01</span><span><b data-en="Design">Tasarım</b><small data-en="Nose cone to motor mount in SolidWorks">SolidWorks'te burundan motor yatağına</small></span><i class="ilerleme"></i></button>
 <button role="tab" aria-selected="false" aria-controls="pnl-2" id="tab-2" tabindex="-1"><span class="no">02</span><span><b data-en="Simulation">Simülasyon</b><small data-en="Flying it in OpenRocket first">OpenRocket ile önce sanal uçuş</small></span><i class="ilerleme"></i></button>
 <button role="tab" aria-selected="false" aria-controls="pnl-3" id="tab-3" tabindex="-1"><span class="no">03</span><span><b data-en="Manufacturing">Üretim</b><small data-en="From CAD to parts in the workshop">Çizimden atölyedeki parçaya</small></span><i class="ilerleme"></i></button>
 <button role="tab" aria-selected="false" aria-controls="pnl-4" id="tab-4" tabindex="-1"><span class="no">04</span><span><b data-en="Launch &amp; recovery">Atış ve kurtarma</b><small data-en="Up to apogee, back down safely">Tepe noktasına çık, güvenle in</small></span><i class="ilerleme"></i></button>
 </div>
 <div class="panel-kap">
 <div class="panel aktif" role="tabpanel" id="pnl-1" aria-labelledby="tab-1">
-<div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>roket_govde.SLDASM</span></div><div class="pencere-ic"><svg viewBox="0 0 560 340" width="100%" height="100%" aria-hidden="true"><g class="ciz-grup" stroke="#8D98B3" stroke-width="1.2" fill="none"><path d="M60 170 C110 120,160 110,220 110 L470 110 L470 230 L220 230 C160 230,110 220,60 170 Z"/><ellipse cx="220" cy="170" rx="14" ry="60"/><ellipse cx="300" cy="170" rx="14" ry="60"/><ellipse cx="380" cy="170" rx="14" ry="60"/><ellipse cx="470" cy="170" rx="14" ry="60"/><path d="M410 110 L470 50 L510 50 L470 110 M410 230 L470 290 L510 290 L470 230"/></g><g stroke="#FF7A2F" stroke-width="1.5"><line x1="60" y1="305" x2="510" y2="305"/><line x1="60" y1="297" x2="60" y2="313"/><line x1="510" y1="297" x2="510" y2="313"/></g></svg></div></div>
-<p data-en="We model the nose cone, body tube, fins and centering rings with manufacturable dimensions. New members finish their first assembly in training week.">Burun konisi, gövde, kanatçık ve merkezleme halkalarını üretilebilir ölçülerle modelliyoruz. Yeni üyeler ilk montajlarını eğitim haftasında çıkarıyor.</p>
+<div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>roket_montaj.SLDASM</span></div><div class="pencere-ic"><svg viewBox="0 0 560 340" width="100%" height="100%" role="img" aria-label="Roketin yandan kesit görünümü ve parçaları">
+<g class="ciz-grup" stroke="#5A6680" stroke-width="1.4" fill="none">
+<path pathLength="900" d="M30 150 C55 122,85 124,120 124 L500 124 L500 176 L120 176 C85 176,55 178,30 150 Z"/>
+<path pathLength="900" d="M430 124 L470 84 L500 84 L500 124 M430 176 L470 216 L500 216 L500 176"/>
+<line pathLength="900" x1="120" y1="124" x2="120" y2="176"/><line pathLength="900" x1="260" y1="124" x2="260" y2="176"/><line pathLength="900" x1="300" y1="124" x2="300" y2="176"/>
+<path pathLength="900" d="M500 136 L512 136 L512 164 L500 164"/>
+</g>
+<rect x="260" y="124" width="40" height="52" fill="#E8EEFF" stroke="#2F6FE0" stroke-width="1.2"/>
+<g stroke="#8D98B3" stroke-width="1" stroke-dasharray="4 3" fill="none">
+<ellipse cx="165" cy="150" rx="32" ry="16"/><rect x="208" y="136" width="44" height="28" rx="3"/>
+<ellipse cx="345" cy="150" rx="28" ry="14"/>
+</g>
+<rect x="390" y="138" width="118" height="24" rx="3" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.3"/>
+<path d="M508 140 L516 136 L516 164 L508 160 Z" fill="#D9621C"/>
+<g stroke="#2A3553" stroke-width="2.4"><line x1="398" y1="126" x2="398" y2="174"/><line x1="445" y1="126" x2="445" y2="174"/><line x1="494" y1="126" x2="494" y2="174"/></g>
+<g stroke="#B6BED0" stroke-width="1">
+<line x1="75" y1="60" x2="75" y2="130"/><line x1="190" y1="60" x2="190" y2="124"/><line x1="280" y1="60" x2="280" y2="124"/><line x1="370" y1="60" x2="370" y2="124"/><line x1="485" y1="60" x2="485" y2="84"/>
+<line x1="165" y1="166" x2="165" y2="236"/><line x1="230" y1="164" x2="230" y2="262"/><line x1="345" y1="164" x2="345" y2="236"/><line x1="445" y1="174" x2="445" y2="262"/><line x1="470" y1="162" x2="470" y2="236"/>
+</g>
+<g font-family="Inter" font-size="11" fill="#4A5570" text-anchor="middle">
+<text x="75" y="54">Burun konisi</text><text x="190" y="54">Üst gövde</text><text x="280" y="54" fill="#2F6FE0">Aviyonik</text><text x="370" y="54">Alt gövde</text><text x="485" y="54">Kanatçık</text>
+<text x="165" y="250">Ana paraşüt</text><text x="230" y="276">Faydalı yük</text><text x="345" y="250">Sürüklenme paraşütü</text><text x="445" y="276">Merkezleme halkaları</text><text x="470" y="250" fill="#D9621C">Motor</text>
+</g>
+<g stroke="#FF7A2F" stroke-width="1.4"><line x1="30" y1="310" x2="516" y2="310"/><line x1="30" y1="302" x2="30" y2="318"/><line x1="516" y1="302" x2="516" y2="318"/></g>
+<text x="273" y="330" font-family="Inter" font-size="11" fill="#5A6680" text-anchor="middle">Toplam boy</text>
+</svg></div></div>
+<p data-en="We model the nose cone, upper and lower body tubes, avionics bay, motor mount, centering rings and fins in SolidWorks with manufacturable dimensions, and leave room for the parachutes and payload.">Burun konisi, üst ve alt gövde, aviyonik bölmesi, motor yatağı, merkezleme halkaları ve kanatçıkları SolidWorks'te üretilebilir ölçülerle modelliyoruz; paraşütlere ve faydalı yüke yer ayırıyoruz.</p>
 </div>
 <div class="panel" role="tabpanel" id="pnl-2" aria-labelledby="tab-2" hidden>
 <div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>OpenRocket · Teknofest26 motorları</span></div><div class="pencere-ic" style="padding:20px"><div style="display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#4A5570"><span style="color:#D9481B">● N3300</span><span style="color:#A87800">● M1850</span><span style="color:#2F6FE0">● L1256</span><span style="margin-left:auto" data-en="Thrust (N) – Time (s)">İtki (N) – Zaman (s)</span></div>
@@ -143,21 +180,25 @@
 <p data-en="We calculate stability, apogee and rail exit velocity with the official TEKNOFEST thrust curves.">Stabilite, tepe noktası ve rampa çıkış hızını TEKNOFEST'in resmi itki eğrileriyle hesaplıyoruz. <a href="#kaynaklar">Motor paketini indir →</a></p>
 </div>
 <div class="panel" role="tabpanel" id="pnl-3" aria-labelledby="tab-3" hidden>
-<div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>Patlatılmış görünüm</span></div><div class="pencere-ic"><svg viewBox="0 0 560 340" width="100%" height="100%" aria-hidden="true">
-<g class="patla" font-family="Inter" font-size="11" fill="#5A6680">
-<g class="parca p1"><path d="M40 170 C70 140,100 132,140 132 L140 208 C100 208,70 200,40 170 Z" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.5"/><text x="58" y="232">Burun konisi</text></g>
-<g class="parca p2"><rect x="170" y="132" width="150" height="76" rx="3" fill="#EEF1F6" stroke="#5A6680" stroke-width="1.5"/><text x="212" y="232">Gövde</text></g>
-<g class="parca p3"><rect x="350" y="148" width="60" height="44" rx="3" fill="#E8EEFF" stroke="#2F6FE0" stroke-width="1.5"/><circle cx="380" cy="170" r="10" fill="none" stroke="#2F6FE0" stroke-width="1.5"/><text x="342" y="232">Merkezleme</text></g>
-<g class="parca p4"><path d="M440 132 L500 84 L524 84 L500 132 Z M440 208 L500 256 L524 256 L500 208 Z" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.5"/><rect x="440" y="132" width="60" height="76" fill="#EEF1F6" stroke="#5A6680" stroke-width="1.5"/><text x="446" y="282">Kanatçıklar</text></g>
+<div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>Patlatılmış görünüm</span></div><div class="pencere-ic"><svg viewBox="0 0 560 340" width="100%" height="100%" role="img" aria-label="Roket parçalarının patlatılmış görünümü">
+<g class="patla2" font-family="Inter" font-size="11" fill="#4A5570" text-anchor="middle">
+<g class="pt" style="--dx:30px"><path d="M20 110 C40 88,62 88,90 88 L90 132 C62 132,40 132,20 110 Z" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.5"/><text x="55" y="160">Burun konisi</text></g>
+<g class="pt" style="--dx:12px"><rect x="108" y="88" width="112" height="44" rx="2" fill="#EEF1F6" stroke="#5A6680" stroke-width="1.5"/><text x="164" y="160">Üst gövde</text></g>
+<g class="pt" style="--dx:-6px"><rect x="238" y="92" width="52" height="36" rx="2" fill="#E8EEFF" stroke="#2F6FE0" stroke-width="1.5"/><rect x="254" y="88" width="20" height="44" fill="#2F6FE0" opacity=".85"/><text x="264" y="160">Aviyonik bölmesi</text></g>
+<g class="pt" style="--dx:-24px"><rect x="308" y="88" width="150" height="44" rx="2" fill="#EEF1F6" stroke="#5A6680" stroke-width="1.5"/><path d="M400 88 L436 58 L458 58 L458 88 Z M400 132 L436 162 L458 162 L458 132 Z" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.4"/><text x="370" y="182">Alt gövde + kanatçıklar</text></g>
+<g class="pt" style="--dx:40px"><rect x="70" y="240" width="190" height="24" rx="2" fill="#F4F6FA" stroke="#5A6680" stroke-width="1.3"/>
+<g fill="#C9CFDB" stroke="#2A3553" stroke-width="1.2"><rect x="88" y="230" width="8" height="44" rx="2"/><rect x="156" y="230" width="8" height="44" rx="2"/><rect x="236" y="230" width="8" height="44" rx="2"/></g><text x="165" y="300">Motor yatağı + merkezleme halkaları</text></g>
+<g class="pt" style="--dx:-30px"><rect x="300" y="242" width="140" height="20" rx="3" fill="#FFE9DC" stroke="#D9621C" stroke-width="1.4"/><path d="M440 244 L452 239 L452 265 L440 260 Z" fill="#D9621C"/><text x="376" y="300">Motor</text></g>
+<g class="pt" style="--dx:-46px"><rect x="478" y="236" width="18" height="32" rx="2" fill="#C9CFDB" stroke="#2A3553" stroke-width="1.3"/><text x="487" y="300">Motor tutucu</text></g>
 </g></svg></div></div>
-<p data-en="Designs become parts: nose cone, body, centering rings and fins, put together in the workshop.">Tasarım parçaya dönüşüyor: burun konisi, gövde, merkezleme halkaları ve kanatçıklar atölyede bir araya geliyor.</p>
+<p data-en="Designs become parts: the motor mount and centering rings go into the lower body, the fins are bonded on, the avionics bay joins the two body tubes, and the motor is held by the retainer.">Tasarım parçaya dönüşüyor: motor yatağı merkezleme halkalarıyla alt gövdeye yerleşiyor, kanatçıklar gövdeye sabitleniyor, aviyonik bölmesi üst ve alt gövdeyi birleştiriyor, motor da motor tutucuyla yerinde kalıyor.</p>
 </div>
 <div class="panel" role="tabpanel" id="pnl-4" aria-labelledby="tab-4" hidden>
 <div class="pencere"><div class="pencere-ust"><i></i><i></i><i></i><span>Uçuş profili</span></div><div class="pencere-ic"><svg viewBox="0 0 560 340" width="100%" height="100%" aria-hidden="true">
 <g stroke="#E3E6EE"><line x1="30" y1="300" x2="540" y2="300"/></g>
 <path class="yorunge" d="M60 300 C120 120,220 40,300 40 C380 40,450 160,500 300" fill="none" stroke="#D9621C" stroke-width="2.5" stroke-dasharray="6 6"/>
 <g font-family="Inter" font-size="12" fill="#121A2E">
-<circle cx="300" cy="40" r="6" fill="#D9621C"/><text x="270" y="24">Apogee</text>
+<circle cx="300" cy="40" r="6" fill="#D9621C"/><text x="262" y="24">Tepe noktası</text>
 <g transform="translate(372 78)"><path d="M-14 0 A14 10 0 0 1 14 0 Z" fill="#2F6FE0"/><line x1="-14" y1="0" x2="0" y2="18" stroke="#2F6FE0"/><line x1="14" y1="0" x2="0" y2="18" stroke="#2F6FE0"/></g><text x="392" y="82">Sürüklenme paraşütü</text>
 <g transform="translate(470 200)"><path d="M-22 0 A22 14 0 0 1 22 0 Z" fill="#A87800"/><line x1="-22" y1="0" x2="0" y2="24" stroke="#A87800"/><line x1="22" y1="0" x2="0" y2="24" stroke="#A87800"/></g><text x="410" y="244">Ana paraşüt</text>
 <text x="40" y="324">Rampa</text>
@@ -179,11 +220,11 @@
 </div>
 <div class="proje-izgara">
 <a class="proje" href="https://www.instagram.com/sbtu_roket/p/DgAAOXLM1ge/" target="_blank" rel="noopener">
-<div class="proje-ust"><span class="durum acik-durum" data-en="Applications open">Başvurular açık</span><span class="proje-tur">TEKNOFEST</span></div>
+<div class="proje-ust"><span class="durum devam" data-en="In progress">Çalışmalar sürüyor</span><span class="proje-tur">TEKNOFEST</span></div>
 <h3 data-en="Lagari Rocket Team">Lagari Roket Takımı</h3>
-<p data-en="Our team for the TEKNOFEST Medium Altitude category. Join to design, build and fly a competition rocket.">TEKNOFEST Orta İrtifa kategorisindeki takımımız. Bir yarışma roketini tasarlamak, üretmek ve uçurmak için ekibe katıl.</p>
-<ul class="ozellik"><li><b data-en="Category">Kategori</b><span data-en="Medium Altitude">Orta İrtifa</span></li><li><b data-en="Status">Durum</b><span data-en="Recruiting">Ekip kuruluyor</span></li></ul>
-<span class="proje-git" data-en="Apply →">Başvur →</span>
+<p data-en="Our team for the TEKNOFEST Medium Altitude category. The team is formed and working on designing, building and flying a competition rocket.">TEKNOFEST Orta İrtifa kategorisindeki takımımız. Ekip kuruldu; bir yarışma roketini tasarlamak, üretmek ve uçurmak için çalışıyor.</p>
+<ul class="ozellik"><li><b data-en="Category">Kategori</b><span data-en="Medium Altitude">Orta İrtifa</span></li><li><b data-en="Status">Durum</b><span data-en="Team formed">Ekip kuruldu</span></li></ul>
+<span class="proje-git" data-en="Follow on Instagram →">Instagram'da takip et →</span>
 </a>
 <a class="proje" href="nasa-space-apps-2026.html">
 <div class="proje-ust"><span class="durum yayinda" data-en="Live">Yayında</span><span class="proje-tur">NASA Space Apps</span></div>
@@ -250,21 +291,9 @@
 </div>
 <div class="izgara">
 <div class="kart"><div class="ekip-ik">AE</div><h3 data-en="Aerodynamics">Aerodinamik</h3><p data-en="Nose cone and fin geometry, stability analysis.">Burun konisi ve kanatçık geometrisi, stabilite analizi.</p></div>
-<div class="kart"><div class="ekip-ik">YP</div><h3 data-en="Structures">Yapısal &amp; Mekanik</h3><p data-en="Body, motor mount and assembly; CAD and manufacturing.">Gövde, kundak ve montaj; CAD ve üretim.</p></div>
+<div class="kart"><div class="ekip-ik">YP</div><h3 data-en="Structures">Yapısal &amp; Mekanik</h3><p data-en="Body tubes, motor mount and assembly; CAD and manufacturing.">Üst ve alt gövde, motor yatağı ve montaj; CAD ve üretim.</p></div>
 <div class="kart"><div class="ekip-ik">AV</div><h3 data-en="Avionics">Aviyonik</h3><p data-en="Flight computer, sensors and ground station.">Uçuş bilgisayarı, sensörler ve yer istasyonu.</p></div>
 <div class="kart"><div class="ekip-ik">KS</div><h3 data-en="Recovery">Kurtarma</h3><p data-en="Parachute sizing and separation mechanisms.">Paraşüt hesabı ve ayrılma mekanizmaları.</p></div>
-</div>
-</div>
-</section>
-
-<section id="etkinlikler" class="acik bolum-pad">
-<div class="kap">
-<p class="ust-etiket" data-en="Events">Etkinlikler</p>
-<h2 class="bolum" style="margin-bottom:40px" data-en="Upcoming trainings">Yaklaşan eğitimler</h2>
-<div style="border-top:1px solid var(--acik-cizgi)">
-<div class="etk"><div class="tarih"><b>[GG]</b><span>[AY]</span></div><div style="flex:1 1 360px"><h3 data-en="Rocketry fundamentals">Temel Roketçilik</h3><p>[Saat] · [Salon]</p></div><span class="etiket" data-en="Phase 1">Faz 1</span></div>
-<div class="etk"><div class="tarih"><b>[GG]</b><span>[AY]</span></div><div style="flex:1 1 360px"><h3 data-en="Your first rocket in OpenRocket">OpenRocket ile ilk roketin</h3><p data-en="[Time] · [Room] · Bring your laptop">[Saat] · [Salon] · Bilgisayarını getir</p></div><span class="etiket" data-en="Phase 2">Faz 2</span></div>
-<div class="etk"><div class="tarih"><b>[GG]</b><span>[AY]</span></div><div style="flex:1 1 360px"><h3 data-en="Body assembly in SolidWorks">SolidWorks ile gövde montajı</h3><p>[Saat] · [Salon]</p></div><span class="etiket" data-en="Phase 3">Faz 3</span></div>
 </div>
 </div>
 </section>
@@ -272,19 +301,21 @@
 <section id="donem" class="bolum-pad">
 <div class="kap">
 <div class="bas-satir">
-<div><p class="ust-etiket" data-en="Fall 2026">Güz 2026</p><h2 class="bolum" data-en="What we did this term">Bu dönem neler yaptık?</h2></div>
+<div><p class="ust-etiket" data-en="Fall 2026">Güz 2026</p><h2 class="bolum" data-en="What we did this term">Bu dönem neler yaptık?</h2><p style="margin:12px 0 0;color:var(--metin-2)" data-en="Scroll down and follow the rocket.">Aşağı kaydır, roketi takip et.</p></div>
 <a href="donemin-ilk-adimlari.html" style="font-weight:600;text-decoration:none" data-en="Read the summary →">Özeti oku →</a>
 </div>
-<ol class="zaman">
-<li><time>16 Eki</time><b data-en="Stand day">Stant günü</b><span data-en="We met students on campus.">Kampüste öğrencilerle buluştuk.</span></li>
-<li><time>18 Eki</time><b data-en="New members">Yeni üyeler</b><span data-en="Welcome aboard!">Aramıza hoş geldiniz!</span></li>
-<li><time>23 Eki</time><b data-en="From roots to the sky">Köklerden göklere</b><span data-en="We planted saplings in the campus garden.">Okul bahçesine fidan diktik.</span></li>
-<li><time>6 Kas</time><b data-en="Film screening">Bandırma Füze Kulübü</b><span data-en="We watched the story together.">Gösterimini birlikte izledik.</span></li>
-<li><time>7 Kas</time><b data-en="First board meeting">İlk yönetim kurulu</b><span data-en="Plans for the term are set.">Dönemin planları netleşti.</span></li>
-<li><time>14–15 Kas</time><b>NASA Space Apps</b><span data-en="Two teams: Left-Behind League and ARES-NAV.">İki takım: Geride Kalanlar Ligi ve ARES-NAV.</span></li>
-<li><time>21 Kas</time><b data-en="Lagari Rocket Team">Lagari Roket Takımı</b><span data-en="Applications for TEKNOFEST Medium Altitude.">TEKNOFEST Orta İrtifa başvuruları.</span></li>
-<li class="simdi"><time>14 Ara</time><b data-en="Rocketry &amp; Avionics Training">Roket &amp; Aviyonik Eğitimi</b><span data-en="TEKNOFEST, model rockets, avionics and Kahoot.">TEKNOFEST, model roket, aviyonik ve Kahoot.</span></li>
+<div class="yilan-kap">
+<svg class="yilan-svg" aria-hidden="true"><path class="yilan-iz"/><path class="yilan-dolu"/><g class="yilan-roket"><path d="M0 -13 C5 -7,5 5,5 10 L-5 10 C-5 5,-5 -7,0 -13 Z" fill="#EEF1F6"/><path d="M0 -13 C3 -9,4.4 -6,4.8 -3 L-4.8 -3 C-4.4 -6,-3 -9,0 -13 Z" fill="#FF7A2F"/><path d="M-5 4 L-9 12 L-5 10 Z M5 4 L9 12 L5 10 Z" fill="#8D98B3"/><path class="yilan-alev" d="M-3 11 C-2 16,0 21,0 24 C0 21,2 16,3 11 Z" fill="#FFB347"/></g></svg>
+<ol class="yilan">
+<li><i class="yilan-nokta"></i><div class="yilan-kart"><div class="yilan-metin"><time data-en="Oct 16">16 Eki</time><b data-en="Stand day">Stant günü</b><span data-en="We set up our stand and met students on campus.">Kampüste standımızı kurduk, öğrencilerle tanıştık.</span></div></div></li>
+<li><i class="yilan-nokta"></i><div class="yilan-kart"><div class="yilan-metin"><time data-en="Oct 23">23 Eki</time><b data-en="From roots to the sky">Köklerden göklere</b><span data-en="We planted saplings in the campus garden.">Okul bahçesine fidanlarımızı diktik.</span></div></div></li>
+<li><i class="yilan-nokta"></i><a class="yilan-kart" href="donemin-ilk-adimlari.html"><img src="film-acilis.jpg" alt="" loading="lazy"><div class="yilan-metin"><time data-en="Nov 6">6 Kas</time><b data-en="Bandırma Missile Club">Bandırma Füze Kulübü</b><span data-en="We watched the story of Turkish rocketry together.">Türk roketçiliğinin hikâyesini birlikte izledik.</span></div></a></li>
+<li><i class="yilan-nokta"></i><div class="yilan-kart"><div class="yilan-metin"><time data-en="Nov 7">7 Kas</time><b data-en="First board meeting">İlk yönetim kurulu</b><span data-en="We set the plans and projects for the term.">Dönemin planları ve projelerimiz netleşti.</span></div></div></li>
+<li><i class="yilan-nokta"></i><a class="yilan-kart" href="nasa-space-apps-2026.html"><img src="gkl-takim.jpg" alt="" loading="lazy"><div class="yilan-metin"><time data-en="Nov 14–15">14–15 Kas</time><b data-en="NASA Space Apps">NASA Space Apps</b><span data-en="Two teams: Left-Behind League and ARES-NAV.">İki takımla katıldık: Geride Kalanlar Ligi ve ARES-NAV.</span></div></a></li>
+<li><i class="yilan-nokta"></i><a class="yilan-kart" href="https://www.instagram.com/sbtu_roket/p/DgAAOXLM1ge/" target="_blank" rel="noopener"><div class="yilan-metin"><time data-en="Nov 21">21 Kas</time><b data-en="Lagari Rocket Team">Lagari Roket Takımı</b><span data-en="We formed our team for TEKNOFEST Medium Altitude.">TEKNOFEST Orta İrtifa için takımımızı kurduk.</span></div></a></li>
+<li class="simdi"><i class="yilan-nokta"></i><a class="yilan-kart" href="roket-aviyonik-egitimi.html"><img src="egitim-teknofest.jpg" alt="" loading="lazy"><div class="yilan-metin"><time data-en="Dec 14">14 Ara</time><b data-en="Rocketry &amp; Avionics Training">Roket &amp; Aviyonik Eğitimi</b><span data-en="TEKNOFEST, model rockets, avionics and a Kahoot quiz.">TEKNOFEST, model roket, aviyonik ve Kahoot yarışması.</span></div></a></li>
 </ol>
+</div>
 </div>
 </section>
 
@@ -381,7 +412,7 @@
 <div class="kap">
 <div class="sutunlar">
 <div class="sutun"><img src="logo.png" alt="" width="64" height="64" style="margin-bottom:8px"><b>SBTÜ Roket ve İtki Topluluğu</b><span style="color:var(--metin-3);line-height:1.6" data-en="Student society of Sivas University of Science and Technology.">Sivas Bilim ve Teknoloji Üniversitesi öğrenci topluluğu.</span></div>
-<div class="sutun"><b data-en="Society">Topluluk</b><a class="lnk" href="#misyon" data-en="Mission">Misyonumuz</a><a class="lnk" href="#ekipler" data-en="Teams">Ekipler</a><a class="lnk" href="#etkinlikler" data-en="Events">Etkinlikler</a></div>
+<div class="sutun"><b data-en="Society">Topluluk</b><a class="lnk" href="#misyon" data-en="Mission">Misyonumuz</a><a class="lnk" href="#ekipler" data-en="Teams">Ekipler</a></div>
 <div class="sutun"><b data-en="Resources">Kaynaklar</b><a class="lnk" href="#kaynaklar" data-en="Motor package">Motor paketi</a><a class="lnk" href="#blog">Blog</a><a class="lnk" href="https://drive.google.com/drive/folders/1BeF9ATCNxcgZCfEFhrYtBJNww1TzLl92" target="_blank" rel="noopener" data-en="Drive archive">Drive arşivi</a><a class="lnk" href="https://eesracarr48.github.io/Left_Behind_League/" target="_blank" rel="noopener">Geride Kalanlar Ligi</a></div>
 <div class="sutun"><b data-en="Contact">İletişim</b><a class="lnk" href="mailto:sbturoket@gmail.com">sbturoket@gmail.com</a><a class="lnk" href="https://instagram.com/sbtu_roket" target="_blank" rel="noopener">Instagram · @sbtu_roket</a><a class="lnk" href="https://chat.whatsapp.com/FBx9B10y2oZHvUGBucpbbo" target="_blank" rel="noopener" data-en="WhatsApp group">WhatsApp grubu</a></div>
 </div>

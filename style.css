@@ -363,3 +363,40 @@ header.ust.kucuk .marka img{width:38px;height:38px}
 .foto-ikili figure img{aspect-ratio:4/3;object-fit:cover}
 @media (max-width:640px){.foto-ikili{grid-template-columns:1fr}}
 .makale figure.dikey{max-width:420px;margin-left:auto;margin-right:auto}.foto-ikili figure.dikey img{aspect-ratio:4/3;object-position:top}
+/* ---------- Yılan zaman çizelgesi ---------- */
+.yilan-kap{position:relative;margin-top:48px}
+.yilan-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.yilan-iz{fill:none;stroke:var(--cizgi-2);stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
+.yilan-dolu{fill:none;stroke:var(--turuncu);stroke-width:3;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(255,122,47,.5))}
+.yilan-roket{transition:opacity .3s}
+.yilan-alev{transform-origin:0 11px;animation:yilanAlev .15s ease-in-out infinite alternate}
+@keyframes yilanAlev{from{transform:scaleY(.7)}to{transform:scaleY(1.15)}}
+.yilan{list-style:none;margin:0;padding:0;position:relative;display:flex;flex-direction:column;gap:56px}
+.yilan li{position:relative;width:calc(50% - 120px);opacity:.35;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.yilan li:nth-child(odd){align-self:flex-start}
+.yilan li:nth-child(even){align-self:flex-end}
+.yilan li.gecti{opacity:1;transform:none}
+.yilan-nokta{position:absolute;top:28px;width:18px;height:18px;border-radius:50%;background:var(--lacivert);border:3px solid var(--turuncu);z-index:1;transition:background .4s,box-shadow .4s,transform .4s}
+.yilan li:nth-child(odd) .yilan-nokta{right:-69px}
+.yilan li:nth-child(even) .yilan-nokta{left:-69px}
+.yilan li.gecti .yilan-nokta{background:var(--turuncu);transform:scale(1.15)}
+.yilan li.simdi .yilan-nokta{box-shadow:0 0 0 7px rgba(255,122,47,.22)}
+.yilan-kart{display:flex;gap:16px;align-items:center;background:var(--lacivert-3);border:1px solid var(--cizgi-2);border-radius:16px;padding:16px 18px;text-decoration:none;color:inherit;transition:border-color .3s,transform .3s}
+a.yilan-kart:hover{border-color:var(--turuncu);transform:translateY(-3px)}
+.yilan-kart img{width:96px;height:72px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.yilan-metin{display:flex;flex-direction:column;gap:4px}
+.yilan-metin time{font-family:var(--baslik);font-size:14px;color:var(--turuncu)}
+.yilan-metin b{font-size:17px;color:#fff}
+.yilan-metin span{font-size:14px;color:var(--metin-3);line-height:1.5}
+@media (max-width:980px) and (min-width:761px){.yilan li{width:calc(50% - 90px)}.yilan li:nth-child(odd) .yilan-nokta{right:-49px}.yilan li:nth-child(even) .yilan-nokta{left:-49px}}
+@media (max-width:760px){
+ .yilan{gap:28px;padding-left:76px}
+ .yilan li,.yilan li:nth-child(odd),.yilan li:nth-child(even){width:100%;align-self:stretch}
+ .yilan li:nth-child(odd) .yilan-nokta{right:auto;left:-74px}
+ .yilan li:nth-child(even) .yilan-nokta{left:-30px}
+ .yilan-kart img{width:72px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){.yilan li{opacity:1;transform:none}.yilan-alev{animation:none}}
+.panel.aktif .patla2 .pt{animation:ayril 3.5s ease-in-out infinite alternate}
+@keyframes ayril{from{transform:translateX(var(--dx))}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.panel.aktif .patla2 .pt{animation:none}}
