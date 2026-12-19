@@ -161,3 +161,58 @@
   addEventListener("resize", kaydirmaGuncelle);
   kaydirmaGuncelle();
 })();
+
+/* ---------- Yılan zaman çizelgesi: kaydırdıkça roket yolda ilerler ---------- */
+(function () {
+  const kap = document.querySelector(".yilan-kap");
+  if (!kap) return;
+  const svg = kap.querySelector(".yilan-svg"), iz = kap.querySelector(".yilan-iz"),
+        dolu = kap.querySelector(".yilan-dolu"), roket = kap.querySelector(".yilan-roket");
+  const lis = Array.from(kap.querySelectorAll(".yilan li"));
+  const azH = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let uz = 0, duraklar = [];
+  function kur() {
+    const k = kap.getBoundingClientRect();
+    const pts = lis.map(li => { const r = li.querySelector(".yilan-nokta").getBoundingClientRect();
+      return [r.left - k.left + r.width / 2, r.top - k.top + r.height / 2]; });
+    if (!pts.length) return;
+    let d = `M${pts[0][0]} ${pts[0][1] - 40} L${pts[0][0]} ${pts[0][1]}`;
+    for (let i = 1; i < pts.length; i++) {
+      const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], my = (y0 + y1) / 2;
+      d += ` C${x0} ${my},${x1} ${my},${x1} ${y1}`;
+    }
+    iz.setAttribute("d", d); dolu.setAttribute("d", d);
+    uz = dolu.getTotalLength();
+    dolu.style.strokeDasharray = uz; 
+    // her durağın yol üzerindeki uzunluğu
+    duraklar = []; let j = 0;
+    for (let L = 0; L <= uz && j < pts.length; L += 2) {
+      const p = dolu.getPointAtLength(L);
+      if (Math.abs(p.y - pts[j][1]) < 2 && Math.abs(p.x - pts[j][0]) < 3) { duraklar.push(L); j++; }
+    }
+    while (duraklar.length < pts.length) duraklar.push(uz);
+    guncelle();
+  }
+  function guncelle() {
+    if (!uz) return;
+    const k = kap.getBoundingClientRect();
+    const hedefY = innerHeight * 0.55 - k.top; // ekranın ortasındaki noktaya kadar ilerle
+    let L = 0;
+    if (azH) L = uz;
+    else { // yol üzerinde hedefY'ye karşılık gelen uzunluğu bul
+      let lo = 0, hi = uz;
+      for (let n = 0; n < 22; n++) { const m = (lo + hi) / 2; if (dolu.getPointAtLength(m).y < hedefY) lo = m; else hi = m; }
+      L = Math.max(0, Math.min(uz, lo));
+    }
+    dolu.style.strokeDashoffset = uz - L;
+    const p = dolu.getPointAtLength(L), q = dolu.getPointAtLength(Math.min(uz, L + 1));
+    const aci = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI + 90;
+    roket.setAttribute("transform", `translate(${p.x} ${p.y}) rotate(${aci}) scale(1.7)`);
+    lis.forEach((li, i) => li.classList.toggle("gecti", azH || L >= duraklar[i] - 40));
+  }
+  addEventListener("scroll", () => requestAnimationFrame(guncelle), { passive: true });
+  addEventListener("resize", kur);
+  addEventListener("load", kur);
+  if (document.fonts) document.fonts.ready.then(kur);
+  kur();
+})();
