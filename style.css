@@ -400,3 +400,6 @@ a.yilan-kart:hover{border-color:var(--turuncu);transform:translateY(-3px)}
 .panel.aktif .patla2 .pt{animation:ayril 3.5s ease-in-out infinite alternate}
 @keyframes ayril{from{transform:translateX(var(--dx))}to{transform:none}}
 @media (prefers-reduced-motion:reduce){.panel.aktif .patla2 .pt{animation:none}}
+.goruntulenme{display:inline-flex;align-items:center;gap:6px;color:var(--metin-3)}
+.goruntulenme[hidden],.okunma[hidden]{display:none}
+.goruntulenme b,.okunma b{color:var(--turuncu);font-weight:600}
