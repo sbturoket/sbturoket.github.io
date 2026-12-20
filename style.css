@@ -403,3 +403,19 @@ a.yilan-kart:hover{border-color:var(--turuncu);transform:translateY(-3px)}
 .goruntulenme{display:inline-flex;align-items:center;gap:6px;color:var(--metin-3)}
 .goruntulenme[hidden],.okunma[hidden]{display:none}
 .goruntulenme b,.okunma b{color:var(--turuncu);font-weight:600}
+/* ---------- Blog bölümleri ---------- */
+.filtre{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.filtre button{font:inherit;font-size:15px;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid var(--acik-cizgi);background:#fff;color:var(--koyu-metin-2);cursor:pointer;transition:all .2s}
+.filtre button:hover{border-color:#FF7A2F;color:var(--koyu-metin)}
+.filtre button[aria-pressed="true"]{background:#121A2E;border-color:#121A2E;color:#fff}
+.filtre-aciklama{margin:0 0 28px;color:var(--koyu-metin-2);font-size:15px}
+.filtre-bos{color:var(--koyu-metin-2)}
+.blog-izgara [hidden]{display:none}
+.yazi-kart.yakinda{border-style:dashed;background:transparent;cursor:default}
+.yazi-kart.yakinda:hover{transform:none;box-shadow:none}
+.yazi-kart.yakinda .kat{color:var(--koyu-metin-2)}
+.blog-cip{font-size:15px;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid var(--acik-cizgi);background:#fff;color:var(--koyu-metin-2);text-decoration:none;transition:all .2s}.blog-cip:hover{border-color:#FF7A2F;color:var(--koyu-metin)}
+.makale blockquote{margin:24px 0;padding:16px 22px;border-left:4px solid var(--turuncu);background:rgba(255,122,47,.07);border-radius:0 12px 12px 0;font-size:19px;line-height:1.6;font-style:italic}
+.kaynaklar-blok{margin-top:48px;padding-top:24px;border-top:1px solid var(--cizgi-2);font-size:14px;color:var(--metin-3)}
+.kaynaklar-blok h2{font-size:20px}.kaynaklar-blok h3{font-size:16px;margin-top:20px}
+.kaynaklar-blok li{margin:6px 0}
