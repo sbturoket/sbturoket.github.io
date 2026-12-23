@@ -1,18 +1,3 @@
-/* ==========================================================
-   AYARLAR – sadece burayı düzenleyin
-   ========================================================== */
-const AYAR = {
-  // İndirme sayacı için GitHub deposu: "kullanici/depo" (örn. "eesracarr48/sbtu-roket").
-  // Boş bırakılırsa butonlar Drive'a gider ve sayaçlar "—" gösterir.
-  repo: "",
-  // Her kaynağın GitHub Release'teki dosya adı (README'deki adımlara bakın)
-  dosyalar: {
-    motor: "TEKNOFEST_Motorlari_2026.zip",
-    motorRehberi: "OpenRocket_TEKNOFEST_Motor_Ekleme_Rehberi.pdf",
-    kurulum: "OpenRocket_Kurulum_Rehberi.pdf"
-  }
-};
-
 /* ---------- Dil seçimi (TR / EN) ---------- */
 (function () {
   const ogeler = document.querySelectorAll("[data-en]");
@@ -29,27 +14,36 @@ const AYAR = {
   if (kayitli === "en") uygula("en");
 })();
 
-/* ---------- İndirme sayaçları (GitHub Releases) ---------- */
-(async function () {
-  if (!AYAR.repo) return;
-  Object.entries(AYAR.dosyalar).forEach(([anahtar, dosya]) => {
-    document.querySelectorAll(`[data-indir="${anahtar}"]`).forEach(a => {
-      a.href = `https://github.com/${AYAR.repo}/releases/latest/download/${encodeURIComponent(dosya)}`;
-    });
-  });
-  try {
-    const yanit = await fetch(`https://api.github.com/repos/${AYAR.repo}/releases?per_page=100`);
-    if (!yanit.ok) return;
-    const surumler = await yanit.json();
-    const sayilar = {};
-    surumler.forEach(s => (s.assets || []).forEach(a => { sayilar[a.name] = (sayilar[a.name] || 0) + a.download_count; }));
-    let toplam = 0;
-    Object.entries(AYAR.dosyalar).forEach(([anahtar, dosya]) => {
-      const n = sayilar[dosya] || 0; toplam += n;
-      document.querySelectorAll(`[data-sayac="${anahtar}"]`).forEach(el => { el.textContent = n.toLocaleString("tr-TR"); });
-    });
+/* ---------- Belge açılma sayaçları (GoatCounter olayları) ---------- */
+(function () {
+  const KOD = "sbturoket";
+  const linkler = document.querySelectorAll("[data-indir]");
+  if (!linkler.length) return;
+  // Tıklanınca "acilis-<anahtar>" olayı sayılır
+  linkler.forEach(a => a.addEventListener("click", () => {
+    try {
+      if (window.goatcounter && window.goatcounter.count)
+        window.goatcounter.count({ path: "acilis-" + a.dataset.indir, title: a.closest(".kart")?.querySelector("h3")?.textContent || a.dataset.indir, event: true });
+    } catch (e) {}
+  }));
+  // Sayıları göster
+  const anahtarlar = [...new Set([...linkler].map(a => a.dataset.indir))];
+  const sayiya = t => parseInt(String(t).replace(/\D/g, ""), 10) || 0;
+  Promise.all(anahtarlar.map(k =>
+    fetch(`https://${KOD}.goatcounter.com/counter/${encodeURIComponent("acilis-" + k)}.json`)
+      .then(r => r.ok ? r.json() : { count: "0" })
+      .catch(() => null)
+      .then(j => {
+        if (!j) return null;
+        const n = sayiya(j.count);
+        document.querySelectorAll(`[data-sayac="${k}"]`).forEach(el => { el.textContent = n.toLocaleString("tr-TR"); });
+        return n;
+      })
+  )).then(liste => {
+    if (liste.every(n => n === null)) return; // sayaç hizmetine ulaşılamadı: "—" kalır
+    const toplam = liste.reduce((t, n) => t + (n || 0), 0);
     document.querySelectorAll("[data-sayac-toplam]").forEach(el => { el.textContent = toplam.toLocaleString("tr-TR"); });
-  } catch (e) { /* sayaç yüklenemezse "—" kalır */ }
+  });
 })();
 
 const yil = document.getElementById("yil");
