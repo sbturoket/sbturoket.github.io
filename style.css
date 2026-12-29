@@ -438,7 +438,7 @@ header.ust.kucuk{box-shadow:0 8px 30px rgba(20,33,61,.08)}
 .proje,.yilan-kart,.kart,.ekip{box-shadow:0 10px 30px rgba(20,33,61,.06)}
 .yilan-iz{stroke:#C9D0DD}
 .sayilar .sayi b,footer.alt .sutun b{color:#fff}
-.sayilar .sayi b{color:#E23A35}
+.sayilar .sayi b{color:#D32F2A}
 
 h1{font-weight:800;letter-spacing:-.04em}h2{font-weight:800;letter-spacing:-.03em}h3{font-weight:700;letter-spacing:-.015em}
 .hero h1{font-weight:800;letter-spacing:-.04em}
@@ -452,17 +452,47 @@ h1{font-weight:800;letter-spacing:-.04em}h2{font-weight:800;letter-spacing:-.03e
 .sayilar .sayi{border-color:#E2E6EE!important}
 #kaynaklar{background:#F4F6F9!important}
 footer.alt{background:#F4F6F9!important;border-top:1px solid #E2E6EE}
-footer.alt .sutun b{color:#14213D}footer.alt a.lnk{color:#4A5570}footer.alt a.lnk:hover{color:#E23A35}footer.alt .dip{color:#66708A}
+footer.alt .sutun b{color:#14213D}footer.alt a.lnk{color:#4A5570}footer.alt a.lnk:hover{color:#D32F2A}footer.alt .dip{color:#66708A}
 .galeri{background:#fff!important}.galeri-bas h2{color:#14213D}
 /* Kaynak kutuları: Isuzu tarzı dolu renkli karolar */
 #kaynaklar .kart{border-radius:24px;border:0;box-shadow:none;padding:32px}
 #kaynaklar .kart:nth-of-type(1){background:#14213D;color:#fff}
-#kaynaklar .kart:nth-of-type(2){background:#E23A35;color:#fff}
+#kaynaklar .kart:nth-of-type(2){background:#D32F2A;color:#fff}
 #kaynaklar .kart:nth-of-type(3){background:#fff;box-shadow:0 10px 30px rgba(20,33,61,.06)}
 #kaynaklar .kart:nth-of-type(1) h3,#kaynaklar .kart:nth-of-type(2) h3{color:#fff}
 #kaynaklar .kart:nth-of-type(1) p,#kaynaklar .kart:nth-of-type(2) p,#kaynaklar .kart:nth-of-type(1) .sayac,#kaynaklar .kart:nth-of-type(2) .sayac{color:rgba(255,255,255,.82)}
 #kaynaklar .kart:nth-of-type(1) .rozet,#kaynaklar .kart:nth-of-type(2) .rozet{background:rgba(255,255,255,.16);color:#fff}
-#kaynaklar .kart:nth-of-type(2) .btn-ana{background:#fff!important;border-color:#fff!important;color:#E23A35!important}
+#kaynaklar .kart:nth-of-type(2) .btn-ana{background:#fff!important;border-color:#fff!important;color:#D32F2A!important}
 #kaynaklar .drive{background:#fff;border:0;border-radius:24px;box-shadow:0 10px 30px rgba(20,33,61,.06)}
 /* Genel: daha yumuşak, büyük köşeler */
 .kart,.proje,.yazi-kart,.yilan-kart,.pencere{border-radius:20px}
+
+/* ===== OKUNABİLİRLİK DÜZELTMELERİ (açık tema kalıntıları) ===== */
+:root{--turuncu:#D32F2A}
+.makale{color:#33405C}
+.makale .not{background:#F5F7FB;color:#33405C}
+.makale .kutu-link,.makale .kutu-link:hover{color:#14213D}
+.makale figcaption,.makale-ust .geri,.makale-ust .meta,.kaynaklar-blok{color:#5B6580}
+.hero p.giris{color:#3E4A66}
+.sekme-liste .no{color:#8A93A8}
+.yayinda{color:#167A43;background:#E3F5EA}
+.devam{color:#2C55B8;background:#E6EEFF}
+.acik-durum{color:#B4231F;background:#FCE6E5}
+.rozet{color:#B4231F;background:#FCE6E5}
+#kaynaklar .kart:nth-of-type(2) .rozet{color:#fff;background:rgba(0,0,0,.18)}
+#kaynaklar .kart:nth-of-type(2) p{color:#fff}
+.ekip-ik{color:#B4231F}
+.kaynakca{color:#5B6580}
+
+/* ===== MOBİL: kalkış sahnesi metnin altında görünsün ===== */
+@media (max-width:700px){
+  .hero{flex-direction:column;align-items:stretch;min-height:0}
+  .hero .kap{order:1;padding-top:48px;padding-bottom:12px}
+  .hero svg.sahne{position:relative;order:2;inset:auto;width:100%;height:auto;aspect-ratio:480/444;display:block}
+  .hero .karartma,.hero .asagi{display:none}
+}
+.adim-liste li>span{color:#fff}
+.sekme-liste .no{color:#6B7591}
+#kaynaklar .kart:nth-of-type(2) p,#kaynaklar .kart:nth-of-type(2) b{color:#fff!important}
+#kaynaklar .kart:nth-of-type(2) span,#kaynaklar .kart:nth-of-type(2) .sayac{color:#fff!important}
+.foto-ikili.dik figure img{aspect-ratio:3/4;object-position:center 30%}

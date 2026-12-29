@@ -1,3 +1,12 @@
+
+/* Mobilde sahneyi rampaya yakınlaştır */
+(function(){
+  const svg=document.querySelector(".hero svg.sahne"); if(!svg) return;
+  const mq=matchMedia("(max-width:700px)");
+  const ayarla=()=>{ if(mq.matches){svg.setAttribute("viewBox","800 236 480 444");svg.setAttribute("preserveAspectRatio","xMidYMid slice");}
+    else{svg.setAttribute("viewBox","0 0 1440 680");svg.setAttribute("preserveAspectRatio","xMaxYMid slice");} };
+  ayarla(); mq.addEventListener ? mq.addEventListener("change",ayarla) : mq.addListener(ayarla);
+})();
 /* SBTÜ Roket – hareket katmanı
    Kaydırınca kalkan roket, dönen kelime, beliren içerik, sayaçlar,
    sekmeli gösterim, zaman çizelgesi ve kart parlaması.
